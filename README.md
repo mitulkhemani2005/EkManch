@@ -47,35 +47,35 @@ graph TD
 ### 🏠 The Landing Page Experience
 *The first touchpoint: A sleek, high-conversion landing page designed to onboard event organizers.*
 
-https://github.com/kushdhruv/EkManch/raw/main/video/dashboard_mainPage.mp4
+https://github.com/mitulkhemani2005/EkManch/raw/main/video/dashboard_mainPage.mp4
 
 ---
 
 ### 🌐 Website Builder
 *From text prompt to fully responsive React landing page using multi-agent AI logic.*
 
-https://github.com/kushdhruv/EkManch/raw/main/video/website_builder.mp4
+https://github.com/mitulkhemani2005/EkManch/raw/main/video/website_builder.mp4
 
 ---
 
 ### 🛠️ Native App Forge
 *Instantly compile and deploy a generic mobile shell into a specialized event experience.*
 
-https://github.com/kushdhruv/EkManch/raw/main/video/app_builder.mp4
+https://github.com/mitulkhemani2005/EkManch/raw/main/video/app_builder.mp4
 
 ---
 
 ### 🎨 AI Content Studio
 *Generate promotional reels and high-resolution posters using AnimateDiff and Google Imagen.*
 
-https://github.com/kushdhruv/EkManch/raw/main/video/ai_generators.mp4
+https://github.com/mitulkhemani2005/EkManch/raw/main/video/ai_generators.mp4
 
 ---
 
 ### 🏪 Creator Marketplace
 *Share and discover community-built event blueprints to accelerate deployment.*
 
-https://github.com/kushdhruv/EkManch/raw/main/video/marketplace.mp4
+https://github.com/mitulkhemani2005/EkManch/raw/main/video/marketplace.mp4
 
 ---
 
@@ -93,7 +93,7 @@ https://github.com/kushdhruv/EkManch/raw/main/video/marketplace.mp4
 
 ### 1. Unified Setup
 ```bash
-git clone https://github.com/kushdhruv/EkManch.git
+git clone https://github.com/mitulkhemani2005/EkManch.git
 cd EkManch
 ```
 
@@ -117,6 +117,20 @@ npx expo start
 - **Multi-Tenant Isolation**: Data is strictly sandboxed at the DB level using `project_id`.
 - **Offline Reliability**: Mobile apps utilize a sync-queue pattern to ensure data persistence during low-connectivity events.
 - **Dynamic Registry**: Navigation and features are loaded via a registry pattern, keeping binaries light and updates instant.
+
+---
+
+## 👨‍💻 About the Author
+
+**Mitul Khemani** — Pre-Final Year | LNMIIT (CGPA: 8.16) | Jaipur 📍
+
+A passionate engineering student obsessed with **Machine Learning**, **Generative AI**, and building real-world systems. From NLP transformers to stock prediction engines — every project ships with intent.
+
+**Core Skills:** NLP & Transformers · Generative AI · Data Pipelines · Time Series Forecasting · System Architecture
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mitul--khemani-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mitul-khemani/)
+[![GitHub](https://img.shields.io/badge/GitHub-mitulkhemani2005-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mitulkhemani2005)
+[![Instagram](https://img.shields.io/badge/Instagram-khemanimitul-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/khemanimitul/)
 
 ---
 <p align="center">
