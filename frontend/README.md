@@ -1,16 +1,16 @@
-# AMD V5 - Smart Registration Helper
+# Ek Manch — Frontend (Control Plane)
 
-A modern Next.js web application that helps users generate smart registration forms with AI-powered features and website builder capabilities.
+The Next.js 14 web dashboard powering the **Ek Manch** Event OS — an AI-driven platform that transforms a text prompt into a fully deployed event experience: website, mobile app, and promotional content.
 
 ## Overview
 
-AMD V5 is a sophisticated web application built with Next.js that combines:
-- **AI-Powered Form Generation** using Google Generative AI and Groq SDK
-- **Smart Registration Helper** - Generate and customize registration forms intelligently
-- **Website Builder** - Create and manage web content with drag-and-drop functionality
+The Ek Manch frontend is a sophisticated web application built with Next.js that combines:
+- **AI-Powered Form & Website Generation** using Google Generative AI and Groq SDK
+- **Smart Registration Helper** — Generate and customize event registration forms intelligently
+- **Website Builder** — Create and manage event web content with drag-and-drop functionality
 - **Database Integration** with Supabase for scalable backend
 - **Payment Processing** with Stripe integration
-- **GitHub Integration** for repository management via GitHub API
+- **GitHub Integration** for repository management and App Forge automation via GitHub API
 
 ## Features
 
@@ -20,7 +20,7 @@ AMD V5 is a sophisticated web application built with Next.js that combines:
 - 📦 Export forms as zipped packages
 - 💳 Stripe payment integration
 - 🗄️ Supabase database for data persistence
-- 🔗 GitHub API integration
+- 🔗 GitHub API integration for App Forge
 - 🎯 Custom component library with Lucide React icons
 - ⚡ Real-time form preview and editing
 - 📱 Responsive design with Tailwind CSS
@@ -58,22 +58,20 @@ AMD V5 is a sophisticated web application built with Next.js that combines:
 ### Installation
 
 1. **Clone the repository:**
-```
-bash
-git clone https://github.com/kushdhruv/AMD_V5.git
-cd AMD_V5
+```bash
+git clone https://github.com/mitulkhemani2005/EkManch.git
+cd EkManch/frontend
 ```
 
 2. **Install dependencies:**
-```
-bash
+```bash
 npm install
 # or
 yarn install
 ```
 
 3. **Environment Setup:**
-Create a `.env.local` file in the root directory with your API keys:
+Create a `.env.local` file in the `frontend/` directory with your API keys:
 ```
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_key
@@ -88,8 +86,7 @@ STRIPE_SECRET_KEY=your_stripe_secret_key
 
 ### Running the Development Server
 
-```
-bash
+```bash
 npm run dev
 # or
 yarn dev
@@ -101,30 +98,27 @@ The application will automatically reload as you make changes to files.
 
 ### Building for Production
 
-```
-bash
+```bash
 npm run build
 npm start
 ```
 
 ### Linting
 
-```
-bash
+```bash
 npm run lint
 ```
 
 ## Project Structure
 
 ```
-AMD_V5/
+EkManch/frontend/
 ├── src/
 │   ├── app/              # Next.js app directory with pages
 │   ├── components/       # Reusable React components
 │   └── lib/             # Utility functions and helpers
 ├── public/              # Static assets
 ├── supabase/            # Supabase configuration
-├── generated-app/       # Generated application output
 ├── package.json         # Project dependencies
 ├── tailwind.config.js   # Tailwind CSS configuration
 ├── postcss.config.mjs   # PostCSS configuration
@@ -163,7 +157,7 @@ Used for generating intelligent form suggestions and content.
 Alternative AI provider for optimized inference.
 
 ### GitHub API
-Enables repository management and integration features.
+Enables repository management and App Forge automation features.
 
 ### Stripe
 Handles payment processing and subscription management.
@@ -176,8 +170,7 @@ Provides database, authentication, and real-time features.
 The application can be deployed on various platforms:
 
 ### Vercel (Recommended)
-```
-bash
+```bash
 npm install -g vercel
 vercel
 ```
@@ -200,14 +193,13 @@ Contributions are welcome! Please follow these steps:
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the [MIT License](../LICENSE).
 
 ## Support
 
 For support, please:
-- Open an issue on GitHub
+- Open an issue on [GitHub](https://github.com/mitulkhemani2005/EkManch/issues)
 - Check existing issues and discussions
-- Visit the project wiki for additional documentation
 
 ## Changelog
 
@@ -237,4 +229,18 @@ For support, please:
 
 ---
 
-**Last Updated:** 2026-02-21 06:56:32
+## 👨‍💻 About the Author
+
+**Mitul Khemani** — Pre-Final Year | LNMIIT (CGPA: 8.16) | Jaipur 📍
+
+A passionate engineering student obsessed with **Machine Learning**, **Generative AI**, and building real-world systems. From NLP transformers to stock prediction engines — every project ships with intent.
+
+**Core Skills:** NLP & Transformers · Generative AI · Data Pipelines · Time Series Forecasting · System Architecture
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mitul--khemani-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mitul-khemani/)
+[![GitHub](https://img.shields.io/badge/GitHub-mitulkhemani2005-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mitulkhemani2005)
+[![Instagram](https://img.shields.io/badge/Instagram-khemanimitul-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/khemanimitul/)
+
+---
+
+**Last Updated:** 2026-08-25
